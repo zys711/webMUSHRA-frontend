@@ -3,7 +3,7 @@ testId: default_example
 bufferSize: 2048
 stopOnErrors: true
 showButtonPreviousPage: true
-remoteService: service/write.php
+remoteService: webmushra-backend-66rk.onrender.com/write_aws-s3.php
 
 
 pages:
