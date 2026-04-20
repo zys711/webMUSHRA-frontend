@@ -76,7 +76,7 @@ function addPagesToPageManager(_pageManager, _pages) {
     } else {
       var pageConfig = _pages[i];
       if (pageConfig.type == "generic") {
-        _pageManager.addPage(new GenericPage(_pageManager, pageConfig));
+        _pageManager.addPage(new GenericPage(_pageManager, pageConfig, session));
       } else if (pageConfig.type == "consent") {
         _pageManager.addPage(new ConsentPage(_pageManager, pageTemplateRenderer, pageConfig));
       } else if (pageConfig.type == "volume") {
