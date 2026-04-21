@@ -1,4 +1,4 @@
-testname: webMUSHRA Example
+testname: Music Mixing & Production Style Control
 testId: default_example
 bufferSize: 2048
 stopOnErrors: true
@@ -10,13 +10,30 @@ pages:
     - type: generic
       id: first_page
       name: Welcome
-      content: Welcome to webMUSHRA!
+      content: |
+        <span style="display:block; text-align:center; margin-bottom:1em;">
+        Welcome to our listening test!
+        <span style="display:block; text-align:center; margin-bottom:1em;">
+        In this test, you will be asked to evaluate music mixing quality and production style similarity.
+        <span style="display:block; text-align:center; margin-bottom:1em;">
+        There are a total of 12 questions, where 3 for mixing quality and 9 for style siimlarity. This test will take approximately 10 to 20 minutes to complete.
+        <hr>
+        Please consider the following statements if you wish to participate in the study. Pressing <strong>Next</strong> below confirms that you are willing to participate in this research.
+        <ul>
+        <li>I understand that my participation is voluntary and that I am free to stop taking part in the study at any time during participation without giving any reason and without my rights being affected.</li>
+        <li>I understand that my data will be accessed by the research team.</li>
+        <li>I understand that my data will be securely stored in Queen Mary Univesity of London and in accordance with the data protection guidelines of the Queen Mary University of London in fully anonymised form.</li>
+        <li>I understand that I can access the information I have provided and request destruction of that information at any time prior to anonymisation. I understand that following anonymisation I will not be able to request withdrawal of the information I have provided.</li>
+        <li>I understand that the researcher will not identify me in any publications and other study outputs using personal information obtained from this study.</li>
+        <li>I understand that the responses collected in this study may be used to support other research in the future, and may be shared in anonymised form with other researchers.</li>
+        </ul>
+
     - type: generic
       id: listener_mixing_experience
       name: Listener Experience
       content: |
         <span style="display:block; text-align:center; margin-bottom:1em;">
-          您是否具有专业混音或相关听力训练经验?
+          Do you have any professional experience in music mixing/production or related fields?
         </span>
       questionnaire:
         - type: choice_with_other
@@ -37,7 +54,7 @@ pages:
     - type: mushra
       id: trial1
       name: MUSHRA
-      content: <span style="display:block; text-align:center; margin-bottom:1em;"> 音量调试：请将音量调试至舒适
+      content: <span style="display:block; text-align:center; margin-bottom:1em;"> Volume adjustment - Please adjust the volume to a comfortable level.
 
       showWaveform: true
       enableLooping: false
@@ -54,15 +71,12 @@ pages:
             name: Automatic Mixing - Question 1
             content: |
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                请聆听所有音频，并评价其整体混音质量。
+                Please listen to all the audio clips and evaluate the overall mixing quality.
               </span>
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                每一组包含同一音频的不同处理版本，请在组内进行比较，并根据相对混音质量进行评分。
-              </span>
-              <span style="display:block; text-align:center; margin-bottom:1em;">
-                如能感知到样本之间的明显差异，请通过拉开评分加以体现。评分范围为 0（非常差）到 100（非常好）。
+                The score range is from 0 (very bad) to 100 (very good). Please use the entire scale.
               <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
-                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                Please note: The highest score should be between 80 and 100, the lowest score should be between 0 and 20.
                 
             enableLooping: false
             showReference: false
@@ -81,15 +95,12 @@ pages:
             name: Automatic Mixing - Question 2
             content: |
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                请聆听所有音频，并评价其整体混音质量。
+                Please listen to all the audio clips and evaluate the overall mixing quality.
               </span>
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                每一组包含同一音频的不同处理版本，请在组内进行比较，并根据相对混音质量进行评分。
-              </span>
-              <span style="display:block; text-align:center; margin-bottom:1em;">
-                如能感知到样本之间的明显差异，请通过拉开评分加以体现。评分范围为 0（非常差）到 100（非常好）。
+                The score range is from 0 (very bad) to 100 (very good). Please use the entire scale.
               <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
-                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                Please note: The highest score should be between 80 and 100, the lowest score should be between 0 and 20.
                 
             enableLooping: false
             showReference: false
@@ -108,15 +119,12 @@ pages:
             name: Automatic Mixing - Question 3
             content: |
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                请聆听所有音频，并评价其整体混音质量。
+                Please listen to all the audio clips and evaluate the overall mixing quality.
               </span>
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                每一组包含同一音频的不同处理版本，请在组内进行比较，并根据相对混音质量进行评分。
-              </span>
-              <span style="display:block; text-align:center; margin-bottom:1em;">
-                如能感知到样本之间的明显差异，请通过拉开评分加以体现。评分范围为 0（非常差）到 100（非常好）。
+                The score range is from 0 (very bad) to 100 (very good). Please use the entire scale.
               <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
-                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                Please note: The highest score should be between 80 and 100, the lowest score should be between 0 and 20.
                 
             enableLooping: false
             showReference: false
@@ -135,15 +143,14 @@ pages:
             name: Style Transfer - Question 1-1
             content: |
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                请聆听本组中的所有音频，并评价其与参考音频（Reference）的混音风格相似度。
+              The reference audio and the sample audio are different pieces of music. Please listen to the reference, then compare all the audio clips and evaluate the similarity of their mixing style to the reference.
+              
               </span>
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                每组包含由不同混音师或算法系统基于同一参考音频学习后生成的多个版本（参考音频与素材音频为不同音乐）。请在组内进行对比，并根据每个样本与Reference的混音风格相似程度进行评分。
-              </span>
-              <span style="display:block; text-align:center; margin-bottom:1em;">
-                如能感知到样本之间的差异，请在评分中体现出差异的大小。评分范围为 0（完全不相似）至 100（风格非常接近）。
+              The scoring range is from 0 (completely dissimilar) to 100 (style is very similar). Please use the entire scale.
               <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
-                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                Please note: The highest score should be between 80 and 100, the lowest score should be between 0 and 20.
+                
                 
             enableLooping: false
             reference: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil comet/参考音频__Comet_Preview_01(1).wav
@@ -163,15 +170,13 @@ pages:
             name: Style Transfer - Question 1-2
             content: |
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                请聆听本组中的所有音频，并评价其与参考音频（Reference）的混音风格相似度。
+              The reference audio and the sample audio are different pieces of music. Please listen to the reference, then compare all the audio clips and evaluate the similarity of their mixing style to the reference.
+              
               </span>
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                每组包含由不同混音师或算法系统基于同一参考音频学习后生成的多个版本（参考音频与素材音频为不同音乐）。请在组内进行对比，并根据每个样本与Reference的混音风格相似程度进行评分。
-              </span>
-              <span style="display:block; text-align:center; margin-bottom:1em;">
-                如能感知到样本之间的差异，请在评分中体现出差异的大小。评分范围为 0（完全不相似）至 100（风格非常接近）。
+              The scoring range is from 0 (completely dissimilar) to 100 (style is very similar). Please use the entire scale.
               <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
-                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                Please note: The highest score should be between 80 and 100, the lowest score should be between 0 and 20.
                 
             enableLooping: false
             reference: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil sevenfeel/参考音频__SevenFeel_UnmasteredWAV_01(1).wav
@@ -191,15 +196,13 @@ pages:
             name: Style Transfer - Question 1-3
             content: |
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                请聆听本组中的所有音频，并评价其与参考音频（Reference）的混音风格相似度。
+              The reference audio and the sample audio are different pieces of music. Please listen to the reference, then compare all the audio clips and evaluate the similarity of their mixing style to the reference.
+              
               </span>
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                每组包含由不同混音师或算法系统基于同一参考音频学习后生成的多个版本（参考音频与素材音频为不同音乐）。请在组内进行对比，并根据每个样本与Reference的混音风格相似程度进行评分。
-              </span>
-              <span style="display:block; text-align:center; margin-bottom:1em;">
-                如能感知到样本之间的差异，请在评分中体现出差异的大小。评分范围为 0（完全不相似）至 100（风格非常接近）。
+              The scoring range is from 0 (completely dissimilar) to 100 (style is very similar). Please use the entire scale.
               <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
-                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                Please note: The highest score should be between 80 and 100, the lowest score should be between 0 and 20.
                 
             enableLooping: false
             reference: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil soul/参考音频__soul_AloneWithYou_Full_Preview_01(1).wav
@@ -219,15 +222,13 @@ pages:
             name: Style Transfer - Question 2-1
             content: |
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                请聆听本组中的所有音频，并评价其与参考音频（Reference）的混音风格相似度。
+              The reference audio and the sample audio are different pieces of music. Please listen to the reference, then compare all the audio clips and evaluate the similarity of their mixing style to the reference.
+              
               </span>
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                每组包含由不同混音师或算法系统基于同一参考音频学习后生成的多个版本（参考音频与素材音频为不同音乐）。请在组内进行对比，并根据每个样本与Reference的混音风格相似程度进行评分。
-              </span>
-              <span style="display:block; text-align:center; margin-bottom:1em;">
-                如能感知到样本之间的差异，请在评分中体现出差异的大小。评分范围为 0（完全不相似）至 100（风格非常接近）。
+              The scoring range is from 0 (completely dissimilar) to 100 (style is very similar). Please use the entire scale.
               <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
-                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                Please note: The highest score should be between 80 and 100, the lowest score should be between 0 and 20.
                 
             enableLooping: false
             reference: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil comet/参考音频__Comet_Preview_01(1).wav
@@ -246,15 +247,13 @@ pages:
             name: Style Transfer - Question 2-2
             content: |
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                请聆听本组中的所有音频，并评价其与参考音频（Reference）的混音风格相似度。
+              The reference audio and the sample audio are different pieces of music. Please listen to the reference, then compare all the audio clips and evaluate the similarity of their mixing style to the reference.
+              
               </span>
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                每组包含由不同混音师或算法系统基于同一参考音频学习后生成的多个版本（参考音频与素材音频为不同音乐）。请在组内进行对比，并根据每个样本与Reference的混音风格相似程度进行评分。
-              </span>
-              <span style="display:block; text-align:center; margin-bottom:1em;">
-                如能感知到样本之间的差异，请在评分中体现出差异的大小。评分范围为 0（完全不相似）至 100（风格非常接近）。
+              The scoring range is from 0 (completely dissimilar) to 100 (style is very similar). Please use the entire scale.
               <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
-                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                Please note: The highest score should be between 80 and 100, the lowest score should be between 0 and 20.
                 
             enableLooping: false
             reference: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil sevenfeel/参考音频__SevenFeel_UnmasteredWAV_01(1).wav
@@ -274,15 +273,13 @@ pages:
             name: Style Transfer - Question 2-3
             content: |
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                请聆听本组中的所有音频，并评价其与参考音频（Reference）的混音风格相似度。
+              The reference audio and the sample audio are different pieces of music. Please listen to the reference, then compare all the audio clips and evaluate the similarity of their mixing style to the reference.
+              
               </span>
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                每组包含由不同混音师或算法系统基于同一参考音频学习后生成的多个版本（参考音频与素材音频为不同音乐）。请在组内进行对比，并根据每个样本与Reference的混音风格相似程度进行评分。
-              </span>
-              <span style="display:block; text-align:center; margin-bottom:1em;">
-                如能感知到样本之间的差异，请在评分中体现出差异的大小。评分范围为 0（完全不相似）至 100（风格非常接近）。
+              The scoring range is from 0 (completely dissimilar) to 100 (style is very similar). Please use the entire scale.
               <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
-                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                Please note: The highest score should be between 80 and 100, the lowest score should be between 0 and 20.
                 
             enableLooping: false
             reference: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil soul/参考音频__soul_AloneWithYou_Full_Preview_01(1).wav
@@ -302,15 +299,13 @@ pages:
             name: Style Transfer - Question 3-1
             content: |
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                请聆听本组中的所有音频，并评价其与参考音频（Reference）的混音风格相似度。
+              The reference audio and the sample audio are different pieces of music. Please listen to the reference, then compare all the audio clips and evaluate the similarity of their mixing style to the reference.
+              
               </span>
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                每组包含由不同混音师或算法系统基于同一参考音频学习后生成的多个版本（参考音频与素材音频为不同音乐）。请在组内进行对比，并根据每个样本与Reference的混音风格相似程度进行评分。
-              </span>
-              <span style="display:block; text-align:center; margin-bottom:1em;">
-                如能感知到样本之间的差异，请在评分中体现出差异的大小。评分范围为 0（完全不相似）至 100（风格非常接近）。
+              The scoring range is from 0 (completely dissimilar) to 100 (style is very similar). Please use the entire scale.
               <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
-                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                Please note: The highest score should be between 80 and 100, the lowest score should be between 0 and 20.
                 
             enableLooping: false
             reference: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil comet/参考音频__Comet_Preview_01(1).wav
@@ -330,15 +325,13 @@ pages:
             name: Style Transfer - Question 3-2
             content: |
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                请聆听本组中的所有音频，并评价其与参考音频（Reference）的混音风格相似度。
+              The reference audio and the sample audio are different pieces of music. Please listen to the reference, then compare all the audio clips and evaluate the similarity of their mixing style to the reference.
+              
               </span>
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                每组包含由不同混音师或算法系统基于同一参考音频学习后生成的多个版本（参考音频与素材音频为不同音乐）。请在组内进行对比，并根据每个样本与Reference的混音风格相似程度进行评分。
-              </span>
-              <span style="display:block; text-align:center; margin-bottom:1em;">
-                如能感知到样本之间的差异，请在评分中体现出差异的大小。评分范围为 0（完全不相似）至 100（风格非常接近）。
+              The scoring range is from 0 (completely dissimilar) to 100 (style is very similar). Please use the entire scale.
               <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
-                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                Please note: The highest score should be between 80 and 100, the lowest score should be between 0 and 20.
                 
             enableLooping: false
             reference: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil sevenfeel/参考音频__SevenFeel_UnmasteredWAV_01(1).wav
@@ -358,15 +351,13 @@ pages:
             name: Style Transfer - Question 3-3
             content: |
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                请聆听本组中的所有音频，并评价其与参考音频（Reference）的混音风格相似度。
+              The reference audio and the sample audio are different pieces of music. Please listen to the reference, then compare all the audio clips and evaluate the similarity of their mixing style to the reference.
+              
               </span>
               <span style="display:block; text-align:center; margin-bottom:1em;">
-                每组包含由不同混音师或算法系统基于同一参考音频学习后生成的多个版本（参考音频与素材音频为不同音乐）。请在组内进行对比，并根据每个样本与Reference的混音风格相似程度进行评分。
-              </span>
-              <span style="display:block; text-align:center; margin-bottom:1em;">
-                如能感知到样本之间的差异，请在评分中体现出差异的大小。评分范围为 0（完全不相似）至 100（风格非常接近）。
+              The scoring range is from 0 (completely dissimilar) to 100 (style is very similar). Please use the entire scale.
               <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
-                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                Please note: The highest score should be between 80 and 100, the lowest score should be between 0 and 20.
                 
             enableLooping: false
             reference: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil soul/参考音频__soul_AloneWithYou_Full_Preview_01(1).wav
