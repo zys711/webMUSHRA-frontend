@@ -1,0 +1,421 @@
+testname: webMUSHRA Example
+testId: default_example
+bufferSize: 2048
+stopOnErrors: true
+showButtonPreviousPage: true
+remoteService: https://webmushra-backend-66rk.onrender.com/write_aws-s3.php
+
+
+pages:
+    - type: generic
+      id: first_page
+      name: Welcome
+      content: Welcome to webMUSHRA!
+    - type: generic
+      id: listener_mixing_experience
+      name: Listener Experience
+      content: |
+        <span style="display:block; text-align:center; margin-bottom:1em;">
+          您是否具有专业混音或相关听力训练经验?
+        </span>
+      questionnaire:
+        - type: choice_with_other
+          label: Experience
+          name: pro_mixing_experience
+          otherPlaceholder: If other, please briefly describe
+          response:
+            - value: yes
+              label: Yes
+            - value: no
+              label: No
+            - value: other
+              label: Other
+        - type: text
+          label: "(optional) your affiliation/organization:"
+          name: pro_mixing_recommandation
+          optional: true
+    - type: mushra
+      id: trial1
+      name: MUSHRA
+      content: <span style="display:block; text-align:center; margin-bottom:1em;"> 音量调试：请将音量调试至舒适
+
+      showWaveform: true
+      enableLooping: false
+      showReference: false
+      createAnchor35: false
+      createAnchor70: false
+      randomize: false
+      stimuli:
+          C1: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon sevenfeel_副本/参考音频__SevenFeel_UnmasteredWAV_01(1).wav
+          
+    - 
+          
+          - type: mushra
+            id: trial_automix_futuresoil
+            name: Automatic Mixing - Question 1
+            content: |
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                请聆听所有音频，并评价其整体混音质量。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                每一组包含同一音频的不同处理版本，请在组内进行比较，并根据相对混音质量进行评分。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                如能感知到样本之间的明显差异，请通过拉开评分加以体现。评分范围为 0（非常差）到 100（非常好）。
+              <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
+                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                
+            enableLooping: false
+            showReference: false
+            createAnchor35: false
+            createAnchor70: false
+            randomize: false
+            stimuli:
+                human: configs/resources/风格迁移听测/混音质量3组/1ChrisB_FutureSoil_/FutureSoil_Preview.wav
+                megami: configs/resources/风格迁移听测/混音质量3组/1ChrisB_FutureSoil_/ChrisB_FutureSoil___megami_automix__MEGAMI_inference_sample7.wav
+                fxnorm: configs/resources/风格迁移听测/混音质量3组/1ChrisB_FutureSoil_/ChrisB_FutureSoil___fxnorm__mix_from_dry_stems.wav
+                equal_loudness: configs/resources/风格迁移听测/混音质量3组/1ChrisB_FutureSoil_/ChrisB_FutureSoil___equal_loudness__equal_loudness_mix.wav
+                distrib: configs/resources/风格迁移听测/混音质量3组/1ChrisB_FutureSoil_/ChrisB_FutureSoil___distrib_nomix_1__MEGAMI_inference_sample1.wav
+                dms: configs/resources/风格迁移听测/混音质量3组/1ChrisB_FutureSoil_/ChrisB_FutureSoil___dms_nomix_1__MEGAMI_inference_sample8.wav
+          
+          - type: mushra
+            id: trial_automix_allsoulmoon
+            name: Automatic Mixing - Question 2
+            content: |
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                请聆听所有音频，并评价其整体混音质量。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                每一组包含同一音频的不同处理版本，请在组内进行比较，并根据相对混音质量进行评分。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                如能感知到样本之间的明显差异，请通过拉开评分加以体现。评分范围为 0（非常差）到 100（非常好）。
+              <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
+                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                
+            enableLooping: false
+            showReference: false
+            createAnchor35: false
+            createAnchor70: false
+            randomize: false
+            stimuli:
+                fxnorm: configs/resources/风格迁移听测/混音质量3组/2AllSoulsMoon/JamesMay_AllSoulsMoon___fxnorm__mix_from_dry_stems.wav
+                equal_loudness: configs/resources/风格迁移听测/混音质量3组/2AllSoulsMoon/JamesMay_AllSoulsMoon___equal_loudness__equal_loudness_mix.wav
+                distrib: configs/resources/风格迁移听测/混音质量3组/2AllSoulsMoon/JamesMay_AllSoulsMoon___distrib_nomix_1__MEGAMI_inference_sample1.wav
+                dms: configs/resources/风格迁移听测/混音质量3组/2AllSoulsMoon/JamesMay_AllSoulsMoon___dms_nomix_1__MEGAMI_inference_sample0.wav
+                human: configs/resources/风格迁移听测/混音质量3组/2AllSoulsMoon/AllSoulsMoon_Preview.wav 
+                megami: configs/resources/风格迁移听测/混音质量3组/2AllSoulsMoon/JamesMay_AllSoulsMoon___megami_automix__MEGAMI_inference_sample4.wav
+
+          - type: mushra
+            id: trial_automix_aprilblues
+            name: Automatic Mixing - Question 3
+            content: |
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                请聆听所有音频，并评价其整体混音质量。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                每一组包含同一音频的不同处理版本，请在组内进行比较，并根据相对混音质量进行评分。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                如能感知到样本之间的明显差异，请通过拉开评分加以体现。评分范围为 0（非常差）到 100（非常好）。
+              <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
+                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                
+            enableLooping: false
+            showReference: false
+            createAnchor35: false
+            createAnchor70: false
+            randomize: false
+            stimuli:
+                megami: configs/resources/风格迁移听测/混音质量3组/3AprilBlues/MoniBlue_AprilBlues___megami_automix__MEGAMI_inference_sample1.wav
+                fxnorm: configs/resources/风格迁移听测/混音质量3组/3AprilBlues/MoniBlue_AprilBlues___fxnorm__mix_from_dry_stems.wav
+                dms: configs/resources/风格迁移听测/混音质量3组/3AprilBlues/MoniBlue_AprilBlues___dms_nomix_1__MEGAMI_inference_sample0.wav
+                equal_loudness: configs/resources/风格迁移听测/混音质量3组/3AprilBlues/MoniBlue_AprilBlues___equal_loudness__equal_loudness_mix.wav
+                human: configs/resources/风格迁移听测/混音质量3组/3AprilBlues/AprilBlues_Preview.wav 
+                distrib: configs/resources/风格迁移听测/混音质量3组/3AprilBlues/MoniBlue_AprilBlues___distrib_nomix_1__MEGAMI_inference_sample0.wav
+
+          - type: mushra
+            id: trial_styletransfer_futuresoil_comet
+            name: Style Transfer - Question 1-1
+            content: |
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                请聆听本组中的所有音频，并评价其与参考音频（Reference）的混音风格相似度。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                每组包含由不同混音师或算法系统基于同一参考音频学习后生成的多个版本（参考音频与素材音频为不同音乐）。请在组内进行对比，并根据每个样本与Reference的混音风格相似程度进行评分。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                如能感知到样本之间的差异，请在评分中体现出差异的大小。评分范围为 0（完全不相似）至 100（风格非常接近）。
+              <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
+                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                
+            enableLooping: false
+            reference: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil comet/参考音频__Comet_Preview_01(1).wav
+            showReferenceAsCondition: false
+            createAnchor35: false
+            createAnchor70: false
+            randomize: false
+            stimuli:
+                stito: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil comet/ChrisB_FutureSoil__comet_stito__output_audio_sigma=0.33.wav
+                human1: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil comet/Comet Version.wav
+                dms: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil comet/ChrisB_FutureSoil__comet_0_dms_1__MEGAMI_inference_sample0.wav
+                human2: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil comet/ChrisB_FutureSoil v2.wav
+                distrib: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil comet/ChrisB_FutureSoil__comet_0_distrib_1__MEGAMI_inference_sample1.wav
+                diffmst: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil comet/ChrisB_FutureSoil__comet_diffmst__pred_mix.wav
+
+          - type: mushra
+            id: trial_styletransfer_futuresoil_sevenfeel
+            name: Style Transfer - Question 1-2
+            content: |
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                请聆听本组中的所有音频，并评价其与参考音频（Reference）的混音风格相似度。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                每组包含由不同混音师或算法系统基于同一参考音频学习后生成的多个版本（参考音频与素材音频为不同音乐）。请在组内进行对比，并根据每个样本与Reference的混音风格相似程度进行评分。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                如能感知到样本之间的差异，请在评分中体现出差异的大小。评分范围为 0（完全不相似）至 100（风格非常接近）。
+              <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
+                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                
+            enableLooping: false
+            reference: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil sevenfeel/参考音频__SevenFeel_UnmasteredWAV_01(1).wav
+            showReferenceAsCondition: false
+            createAnchor35: false
+            createAnchor70: false
+            randomize: false
+            stimuli:
+                stito: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil sevenfeel/ChrisB_FutureSoil__sevenfeel_stito__output_audio_sigma=0.33.wav
+                diffmst: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil sevenfeel/ChrisB_FutureSoil__sevenfeel_diffmst__pred_mix.wav
+                human1: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil sevenfeel/SevenFeel Version.wav
+                dms: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil sevenfeel/ChrisB_FutureSoil__sevenfeel_0_dms_1__MEGAMI_inference_sample1.wav
+                distrib: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil sevenfeel/ChrisB_FutureSoil__sevenfeel_0_distrib_1__MEGAMI_inference_sample0.wav
+                human2: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil sevenfeel/ChrisB_FutureSoil v3.wav
+
+          - type: mushra
+            id: trial_styletransfer_futuresoil_soul
+            name: Style Transfer - Question 1-3
+            content: |
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                请聆听本组中的所有音频，并评价其与参考音频（Reference）的混音风格相似度。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                每组包含由不同混音师或算法系统基于同一参考音频学习后生成的多个版本（参考音频与素材音频为不同音乐）。请在组内进行对比，并根据每个样本与Reference的混音风格相似程度进行评分。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                如能感知到样本之间的差异，请在评分中体现出差异的大小。评分范围为 0（完全不相似）至 100（风格非常接近）。
+              <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
+                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                
+            enableLooping: false
+            reference: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil soul/参考音频__soul_AloneWithYou_Full_Preview_01(1).wav
+            showReferenceAsCondition: false
+            createAnchor35: false
+            createAnchor70: false
+            randomize: false
+            stimuli:
+                dms: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil soul/ChrisB_FutureSoil__soul_0_dms_1__MEGAMI_inference_sample1.wav
+                distrib: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil soul/ChrisB_FutureSoil__soul_0_distrib_1__MEGAMI_inference_sample2.wav
+                diffmst: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil soul/ChrisB_FutureSoil__soul_diffmst__pred_mix.wav
+                human2: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil soul/ChrisB_FutureSoil v1.wav
+                human1: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil soul/Soul Version.wav
+                stito: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil soul/ChrisB_FutureSoil__soul_stito__output_audio_sigma=0.33.wav
+
+          - type: mushra
+            id: trial_styletransfer_allsoulsmoon_comet
+            name: Style Transfer - Question 2-1
+            content: |
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                请聆听本组中的所有音频，并评价其与参考音频（Reference）的混音风格相似度。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                每组包含由不同混音师或算法系统基于同一参考音频学习后生成的多个版本（参考音频与素材音频为不同音乐）。请在组内进行对比，并根据每个样本与Reference的混音风格相似程度进行评分。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                如能感知到样本之间的差异，请在评分中体现出差异的大小。评分范围为 0（完全不相似）至 100（风格非常接近）。
+              <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
+                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                
+            enableLooping: false
+            reference: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil comet/参考音频__Comet_Preview_01(1).wav
+            showReferenceAsCondition: false
+            createAnchor35: false
+            createAnchor70: false
+            randomize: false
+            stimuli:
+                human2: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon comet/JamesMay_AllSoulsMoon v2.wav
+                human1: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon comet/comet.wav
+                dms: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon comet/JamesMay_AllSoulsMoon__comet_0_dms_1__MEGAMI_inference_sample9.wav
+                stito: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon comet/JamesMay_AllSoulsMoon__comet_stito__output_audio_sigma=0.33.wav
+                distrib: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon comet/JamesMay_AllSoulsMoon__comet_0_distrib_1__MEGAMI_inference_sample1.wav
+                diffmst: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon comet/JamesMay_AllSoulsMoon__comet_diffmst__pred_mix.wav
+          - type: mushra
+            id: trial_styletransfer_allsoulsmoon_sevenfeel
+            name: Style Transfer - Question 2-2
+            content: |
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                请聆听本组中的所有音频，并评价其与参考音频（Reference）的混音风格相似度。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                每组包含由不同混音师或算法系统基于同一参考音频学习后生成的多个版本（参考音频与素材音频为不同音乐）。请在组内进行对比，并根据每个样本与Reference的混音风格相似程度进行评分。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                如能感知到样本之间的差异，请在评分中体现出差异的大小。评分范围为 0（完全不相似）至 100（风格非常接近）。
+              <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
+                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                
+            enableLooping: false
+            reference: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil sevenfeel/参考音频__SevenFeel_UnmasteredWAV_01(1).wav
+            showReferenceAsCondition: false
+            createAnchor35: false
+            createAnchor70: false
+            randomize: false
+            stimuli:
+                human1: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon sevenfeel_副本/imi- seven feels.wav
+                stito: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon sevenfeel_副本/JamesMay_AllSoulsMoon__sevenfeel_stito__output_audio_sigma=0.33.wav
+                distrib: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon sevenfeel_副本/JamesMay_AllSoulsMoon__sevenfeel_0_distrib_1__MEGAMI_inference_sample0.wav
+                human2: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon sevenfeel_副本/JamesMay_AllSoulsMoon v3.wav
+                dms: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon sevenfeel_副本/JamesMay_AllSoulsMoon__sevenfeel_0_dms_1__MEGAMI_inference_sample0.wav
+                diffmst: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon sevenfeel_副本/JamesMay_AllSoulsMoon__sevenfeel_diffmst__pred_mix.wav
+
+          - type: mushra
+            id: trial_styletransfer_allsoulsmoon_soul
+            name: Style Transfer - Question 2-3
+            content: |
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                请聆听本组中的所有音频，并评价其与参考音频（Reference）的混音风格相似度。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                每组包含由不同混音师或算法系统基于同一参考音频学习后生成的多个版本（参考音频与素材音频为不同音乐）。请在组内进行对比，并根据每个样本与Reference的混音风格相似程度进行评分。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                如能感知到样本之间的差异，请在评分中体现出差异的大小。评分范围为 0（完全不相似）至 100（风格非常接近）。
+              <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
+                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                
+            enableLooping: false
+            reference: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil soul/参考音频__soul_AloneWithYou_Full_Preview_01(1).wav
+            showReferenceAsCondition: false
+            createAnchor35: false
+            createAnchor70: false
+            randomize: false
+            stimuli:
+                human1: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon soul_副本/imi- alone with you.wav
+                diffmst: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon soul_副本/JamesMay_AllSoulsMoon__soul_diffmst__pred_mix.wav
+                human2: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon soul_副本/JamesMay_AllSoulsMoon v1.wav
+                stito: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon soul_副本/JamesMay_AllSoulsMoon__soul_stito__output_audio_sigma=0.33.wav
+                dms: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon soul_副本/JamesMay_AllSoulsMoon__soul_0_dms_1__MEGAMI_inference_sample5.wav
+                distrib: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon soul_副本/JamesMay_AllSoulsMoon__soul_0_distrib_1__MEGAMI_inference_sample1.wav
+
+          - type: mushra
+            id: trial_styletransfer_moniblue_comet
+            name: Style Transfer - Question 3-1
+            content: |
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                请聆听本组中的所有音频，并评价其与参考音频（Reference）的混音风格相似度。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                每组包含由不同混音师或算法系统基于同一参考音频学习后生成的多个版本（参考音频与素材音频为不同音乐）。请在组内进行对比，并根据每个样本与Reference的混音风格相似程度进行评分。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                如能感知到样本之间的差异，请在评分中体现出差异的大小。评分范围为 0（完全不相似）至 100（风格非常接近）。
+              <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
+                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                
+            enableLooping: false
+            reference: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil comet/参考音频__Comet_Preview_01(1).wav
+            showReferenceAsCondition: false
+            createAnchor35: false
+            createAnchor70: false
+            randomize: false
+            stimuli:
+                distrib: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues comet_副本2/MoniBlue_AprilBlues__comet_0_distrib_30__MEGAMI_inference_sample1.wav
+                diffmst: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues comet_副本2/MoniBlue_AprilBlues__comet_diffmst__pred_mix.wav
+                dms: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues comet_副本2/MoniBlue_AprilBlues__comet_0_dms_1__MEGAMI_inference_sample9.wav
+                human2: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues comet_副本2/MoniBlue_AprilBlues v2.wav
+                stito: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues comet_副本2/MoniBlue_AprilBlues__comet_stito__output_audio_sigma=0.33.wav
+                human1: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues comet_副本2/Comet Version(2).wav
+
+          - type: mushra
+            id: trial_styletransfer_moniblue_sevenfeel
+            name: Style Transfer - Question 3-2
+            content: |
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                请聆听本组中的所有音频，并评价其与参考音频（Reference）的混音风格相似度。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                每组包含由不同混音师或算法系统基于同一参考音频学习后生成的多个版本（参考音频与素材音频为不同音乐）。请在组内进行对比，并根据每个样本与Reference的混音风格相似程度进行评分。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                如能感知到样本之间的差异，请在评分中体现出差异的大小。评分范围为 0（完全不相似）至 100（风格非常接近）。
+              <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
+                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                
+            enableLooping: false
+            reference: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil sevenfeel/参考音频__SevenFeel_UnmasteredWAV_01(1).wav
+            showReferenceAsCondition: false
+            createAnchor35: false
+            createAnchor70: false
+            randomize: false
+            stimuli:
+                dms: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBluesl sevenfeel_副本2/AprilBlues sevenfeelsevenfeel_0_dms_1MEGAMI_inference_sample9.wav
+                human2: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBluesl sevenfeel_副本2/MoniBlue_AprilBlues v3.wav
+                distrib: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBluesl sevenfeel_副本2/AprilBlues sevenfeel MEGAMI_inference_sample9.wav
+                diffmst: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBluesl sevenfeel_副本2/MoniBlue_AprilBlues__sevenfeel_diffmst__pred_mix.wav
+                human1: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBluesl sevenfeel_副本2/SevenFeel Version.wav
+                stito: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBluesl sevenfeel_副本2/MoniBlue_AprilBlues__sevenfeel_stito__output_audio_sigma=0.33.wav
+
+          - type: mushra
+            id: trial_styletransfer_moniblue_soul
+            name: Style Transfer - Question 3-3
+            content: |
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                请聆听本组中的所有音频，并评价其与参考音频（Reference）的混音风格相似度。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                每组包含由不同混音师或算法系统基于同一参考音频学习后生成的多个版本（参考音频与素材音频为不同音乐）。请在组内进行对比，并根据每个样本与Reference的混音风格相似程度进行评分。
+              </span>
+              <span style="display:block; text-align:center; margin-bottom:1em;">
+                如能感知到样本之间的差异，请在评分中体现出差异的大小。评分范围为 0（完全不相似）至 100（风格非常接近）。
+              <span style="display:block; text-align:center;margin-bottom:1em; font-weight:bold;">
+                请注意：最高分应在80-100分之间，最低分应在0-20之间，其余排名可在任意区间内。
+                
+            enableLooping: false
+            reference: configs/resources/风格迁移听测/风格迁移9组/ChrisB_FutureSoil soul/参考音频__soul_AloneWithYou_Full_Preview_01(1).wav
+            showReferenceAsCondition: false
+            createAnchor35: false
+            createAnchor70: false
+            randomize: false
+            stimuli:
+                human2: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues soul_副本2/MoniBlue_AprilBlues v1.wav
+                distrib: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues soul_副本2/MoniBlue_AprilBlues__soul_0_distrib_30__MEGAMI_inference_sample3.wav
+                stito: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues soul_副本2/MoniBlue_AprilBlues__soul_stito__output_audio_sigma=0.33.wav
+                dms: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues soul_副本2/MoniBlue_AprilBlues__soul_0_dms_1__MEGAMI_inference_sample0.wav
+                diffmst: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues soul_副本2/MoniBlue_AprilBlues__soul_diffmst__pred_mix.wav
+                human1: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues soul_副本2/Soul Version.wav
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                   
+    - type: finish
+      name: Thank you
+      content: Thank you for attending!
+      showResults: false
+      writeResults: true
+      questionnaire:
+      - type: long_text
+        label: (optional)对本次听力测试的意见：
+        name: test_message
+        optional: true
