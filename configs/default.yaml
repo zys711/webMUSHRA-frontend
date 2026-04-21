@@ -290,10 +290,10 @@ pages:
             createAnchor35: false
             createAnchor70: false
             stimuli:
-                distrib: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues comet_副本2/Comet Version(2).wav
-                dms: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues comet_副本2/Comet Version(2).wav
-                diffmst: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues comet_副本2/Comet Version(2).wav
-                stito: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues comet_副本2/Comet Version(2).wav
+                distrib: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon soul_副本/JamesMay_AllSoulsMoon__soul_0_distrib_1__MEGAMI_inference_sample1.wav
+                dms: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon soul_副本/JamesMay_AllSoulsMoon__soul_0_dms_1__MEGAMI_inference_sample5.wav
+                diffmst: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon soul_副本/JamesMay_AllSoulsMoon__soul_diffmst__pred_mix.wav
+                stito: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon soul_副本/JamesMay_AllSoulsMoon__soul_stito__output_audio_sigma=0.33.wav
                 human1: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon soul_副本/imi- alone with you.wav
                 human2: configs/resources/风格迁移听测/风格迁移9组/JamesMay_AllSoulsMoon soul_副本/JamesMay_AllSoulsMoon v1.wav
 
@@ -318,10 +318,10 @@ pages:
             createAnchor35: false
             createAnchor70: false
             stimuli:
-                distrib: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues comet_副本2/Comet Version(2).wav
-                dms: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues comet_副本2/Comet Version(2).wav
-                diffmst: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues comet_副本2/Comet Version(2).wav
-                stito: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues comet_副本2/Comet Version(2).wav
+                distrib: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues comet_副本2/MoniBlue_AprilBlues__comet_0_distrib_30__MEGAMI_inference_sample1.wav
+                dms: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues comet_副本2/MoniBlue_AprilBlues__comet_0_dms_1__MEGAMI_inference_sample9.wav
+                diffmst: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues comet_副本2/MoniBlue_AprilBlues__comet_diffmst__pred_mix.wav
+                stito: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues comet_副本2/MoniBlue_AprilBlues__comet_stito__output_audio_sigma=0.33.wav
                 human1: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues comet_副本2/Comet Version(2).wav
                 human2: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBlues comet_副本2/MoniBlue_AprilBlues v2.wav
 
@@ -346,8 +346,8 @@ pages:
             createAnchor35: false
             createAnchor70: false
             stimuli:
-                distrib: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBluesl sevenfeel_副本2/MoniBlue_AprilBlues__sevenfeel_0_distrib_30__MEGAMI_inference_sample4.wav 
-                dms: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBluesl sevenfeel_副本2/MoniBlue_AprilBlues__sevenfeel_0_dms_1__MEGAMI_inference_sample4.wav
+                distrib: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBluesl sevenfeel_副本2/AprilBlues sevenfeel MEGAMI_inference_sample9.wav
+                dms: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBluesl sevenfeel_副本2/AprilBlues sevenfeelsevenfeel_0_dms_1MEGAMI_inference_sample9.wav
                 diffmst: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBluesl sevenfeel_副本2/MoniBlue_AprilBlues__sevenfeel_diffmst__pred_mix.wav
                 stito: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBluesl sevenfeel_副本2/MoniBlue_AprilBlues__sevenfeel_stito__output_audio_sigma=0.33.wav
                 human1: configs/resources/风格迁移听测/风格迁移9组/MoniBlue_AprilBluesl sevenfeel_副本2/SevenFeel Version.wav
